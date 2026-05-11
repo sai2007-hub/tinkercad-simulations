@@ -74,10 +74,23 @@ Digital input/output control using push buttons.
 ```text
 tinkercad-simulations/
 │
+├── README.md
+│
 ├── LED_Blink/
+│   ├── led_blink.ino
+│   └── screenshot.png
+│
 ├── Traffic_Light/
+│   ├── traffic_light.ino
+│   └── simulation.png
+│
 ├── Ultrasonic_Sensor/
-├── LDR_Smart_Light/
+│   ├── ultrasonic.ino
+│   └── circuit.png
+│
+└── LDR_Smart_Light/
+    ├── ldr_light.ino
+    └── project_image.png
 ├── Push_Button_Control/
 └── README.md
 ```
